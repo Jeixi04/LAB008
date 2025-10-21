@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background-image: url('poto.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+header {
+  background-color: rgba(0, 0, 0, 0.8);
+  border-style: solid;
+  border-width: 3px;
+  border-color: red;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: square;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+  color: #ff0000;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero .content {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 40px;
+  border-style: dashed;
+  border-width: 2px;
+  border-color: white;
+}
+
+.hero .content h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  text-decoration: underline;
+}
+
+.hero .content button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: transparent;
+  color: white;
+  border-style: solid;
+  border-color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hero .content button:hover {
+  background-color: red;
+}
+
+footer {
+  background-color: black;
+  border-style: dotted;
+  border-color: red;
+  text-align: center;
+  padding: 10px;
+  text-decoration: underline;
+}
